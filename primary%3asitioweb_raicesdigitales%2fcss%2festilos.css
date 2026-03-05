@@ -1,0 +1,144 @@
+/* ESTILOS GENERALES PARA TODO EL SITIO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5e6; /* Color de fondo crema */
+    color: #333; /* Color de texto gris oscuro */
+}
+
+/* ESTILOS DEL MENÚ DE NAVEGACIÓN */
+nav {
+    background-color: #8b4513; /* Color marrón para el menú */
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Pone los elementos en fila */
+    flex-wrap: wrap; /* Ajusta en pantallas pequeñas */
+    justify-content: center; /* Centra el menú */
+}
+
+nav ul li a {
+    color: white; /* Texto del menú en blanco */
+    text-decoration: none; /* Quita el subrayado */
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 3px; /* Bordes redondeados */
+}
+
+nav ul li a:hover {
+    background-color: #a0522d; /* Color marrón más claro al pasar el dedo */
+}
+
+/* ESTILOS DE LA CABECERA */
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #fff8dc; /* Fondo amarillo claro */
+}
+
+header h1 {
+    color: #8b4513; /* Título en marrón */
+    margin-bottom: 10px;
+    font-size: 2.5em; /* Tamaño grande para el título */
+}
+
+/* ESTILOS DEL CONTENIDO PRINCIPAL */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* SECCIÓN INICIO */
+.inicio {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.inicio img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px; /* Bordes redondeados en la imagen */
+    margin: 20px 0;
+}
+
+/* SECCIÓN NOSOTROS */
+.nosotros {
+    background-color: white; /* Fondo blanco */
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+.nosotros h2 {
+    color: #8b4513; /* Título en marrón */
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+/* SECCIÓN PRODUCTOS */
+.productos {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.productos h2 {
+    color: #8b4513;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.8em;
+}
+
+.productos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* Espacio entre productos */
+}
+
+.producto {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.producto h3 {
+    color: #a0522d; /* Color marrón claro para nombres de productos */
+    margin-bottom: 5px;
+}
+
+/* SECCIÓN CONTACTO */
+.contacto {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contacto h2 {
+    color: #8b4513;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+/* ESTILOS DEL PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #8b4513; /* Fondo marrón */
+    color: white; /* Texto blanco */
+    margin-top: 20px;
+}
+
